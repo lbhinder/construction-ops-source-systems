@@ -1,0 +1,9 @@
+{
+  "system": "Cavanagh-inspired synthetic source systems",
+  "erp": {
+    "export_type": "full nightly snapshot",
+    "nights": ["2025-06-02", "2025-06-03", "2025-06-04"],
+    "files": ["erp_jobs.csv", "erp_cost_codes.csv", "erp_job_estimates.csv", "erp_employees.csv", "erp_rates.csv"],
+    "path_pattern": "erp/{night}/{file}"
+  }
+}

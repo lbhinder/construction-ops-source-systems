@@ -1,0 +1,94 @@
+job_no,job_name,client,job_type,job_status,start_dt,est_complete_dt,contract_value,pm_employee_id,division
+25-1017,Ramsay aggregate haul contract,Lanark County,Aggregate Supply,Closed,2025-02-05,2025-04-03,1594100,001282,Roads
+251052,Ashton parking lot paving,Minto Communities,Paving,Active,2025-05-18,2026-03-28,"5,596,700.00",1275,Land Development
+25-1124,Arnprior parking lot paving,Town of Carleton Place,Paving,ACTIVE,04/02/2025,22/11/2025,"1,523,500.00",1272,Municipal
+25-0955,Perth Mill St bridge deck repair,Town of Carleton Place,Concrete,CLOSED,17/03/2025,2025-12-27,572500,1279,Roads
+25-1116,Arnprior Queen St watermain replacement,Renfrew County,Sewer and Watermain,active ,13/02/2025,04/04/2025,"732,700.00",001296,Municipal
+25-1110,Carp Rd granular supply,Town of Carleton Place,Aggregate Supply,ACTIVE,2025-03-09,2025-06-12,"1,177,100.00",1297,Municipal
+25-1146,Ashton Mill St curb and sidewalk,Lanark County,Concrete,ACTIVE,10/01/2025,2025-10-02,263700,1296,Land Development
+25-0982,Almonte Lake Ave watermain replacement,Town of Perth,Sewer and Watermain,Active,2025-04-09,2025-08-13,"2,455,800.00",1282,Land Development
+25-1115,Smiths Falls lot servicing Ph4,Town of Carleton Place,Grading,ACTIVE,2025-02-05,2025-09-02,290800,001296,Municipal
+25-1136,Barrhaven foundation pours,Lanark County,Concrete,ACTIVE,04/05/2025,21/10/2025,1245200,001297,Roads
+25-0991,Smiths Falls subdivision grading,Lanark County,Grading,ACTIVE,2025-02-20,2025-10-01,"380,200.00",001272,Aggregates
+25-1109,Richmond lot servicing Ph1,Lanark County,Grading,active ,13/03/2025,09/05/2025,2287200,1296,Roads
+25-1161,Hwy 417 mill and pave,MTO,Paving,ACTIVE,12/05/2025,2026-01-19,4374600,1272,Aggregates
+25-0987,Munster Lake Ave bridge deck repair,MTO,Concrete,Active,2025-01-24,14/10/2025,"609,500.00",1290,Land Development
+25-0908,Franktown Rd mill and pave,Mississippi Mills,Paving,active ,22/02/2025,01/11/2025,1053700,001290,Roads
+25-1012,Ashton Coleman St bridge deck repair,City of Ottawa,Concrete,ACTIVE,27/05/2025,2025-10-17,"344,400.00",1276,Municipal
+25-0938,Arnprior Lake Ave bridge deck repair,Lanark County,Concrete,ACTIVE,03/04/2025,2025-11-14,"492,500.00",1301,Land Development
+25-0983,Stittsville subdivision grading,Town of Perth,Grading,active ,24/05/2025,22/10/2025,"2,440,500.00",001272,Municipal
+25-1167,Smiths Falls lot servicing Ph2,Town of Carleton Place,Grading,ACTIVE,2025-05-25,24/01/2026,1225800.00,001275,Municipal
+25-1156,March Rd granular supply,Minto Communities,Aggregate Supply,ACTIVE,2025-03-24,14/06/2025,"648,200.00",1297,Aggregates
+25-0978,Jinkinson aggregate haul contract,Renfrew County,Aggregate Supply,Active,2025-03-23,04/02/2026,"1,532,600.00",001292,Municipal
+25-1028,Hazeldean Rd granular supply,Mississippi Mills,Aggregate Supply,active ,23/04/2025,2025-11-11,"1,052,800.00",1268,Roads
+25-0972,Hwy 417 granular supply,MTO,Aggregate Supply,active ,20/02/2025,2025-12-15,"1,051,800.00",001275,Roads
+250980,Smiths Falls foundation pours,Tamarack Homes,Concrete,ACTIVE,2025-01-10,2025-07-16,"1,398,800.00",1292,Land Development
+25-1165,Hwy 7 granular supply,MTO,Aggregate Supply,Active,2025-04-02,2026-02-08,2221000,001301,Aggregates
+251135,Almonte subdivision grading,Tamarack Homes,Grading,active ,21/02/2025,05/06/2025,2042100,1282,Aggregates
+25-1175,Franktown Rd granular supply,Mississippi Mills,Aggregate Supply,Active,2025-05-02,10/01/2026,"506,300.00",1268,Land Development
+251069,Arnprior Mill St sewer upgrade,Minto Communities,Sewer and Watermain,Active,06/05/2025,10/07/2025,1474700,001272,Roads
+25-1114,Stittsville lot servicing Ph2,Town of Carleton Place,Grading,ACTIVE,11/04/2025,10/07/2025,"718,200.00",1279,Municipal
+25-1046,Perth lot servicing Ph3,Claridge Homes,Grading,active ,2025-04-10,19/09/2025,1017200.00,1272,Roads
+25-0973,Kanata Mill St sewer upgrade,Claridge Homes,Sewer and Watermain,Active,2025-04-21,2026-03-17,"3,055,700.00",001290,Land Development
+25-0909,Carleton Pl. Coleman St curb and sidewalk,Minto Communities,Concrete,ACTIVE,2025-02-07,23/07/2025,849500,001282,Land Development
+251099,March Rd granular supply,Lanark County,Aggregate Supply,Active,2025-02-02,2025-09-29,2437100,001290,Municipal
+250946,Bell's Corners aggregate haul contract,Private,Aggregate Supply,ACTIVE,2025-01-20,21/02/2025,"378,200.00",1296,Aggregates
+251198,Kanata lot servicing Ph3,Lanark County,Grading,ACTIVE,2025-02-13,12/04/2025,600600,001296,Land Development
+251197,Perth site prep,Minto Communities,Grading,active ,2025-03-26,2025-06-14,"239,700.00",001279,Aggregates
+25-0970,Barrhaven lot servicing Ph3,Mississippi Mills,Grading,ACTIVE,2025-02-23,29/03/2025,"325,600.00",001282,Municipal
+251123,Carleton Pl. Moore St sewer upgrade,Town of Perth,Sewer and Watermain,Active,2025-03-09,2025-07-12,"3,712,400.00",001268,Aggregates
+25-1141,Smiths Falls parking lot paving,Claridge Homes,Paving,ACTIVE,23/05/2025,2025-11-30,1180800.00,001279,Roads
+251181,March Rd granular supply,City of Ottawa,Aggregate Supply,ACTIVE,03/01/2025,16/03/2025,"1,876,000.00",1292,Land Development
+25-0906,Kanata Moore St bridge deck repair,Minto Communities,Concrete,ACTIVE,27/02/2025,24/10/2025,589000,1292,Roads
+25-1053,Hwy 417 resurfacing Ph2,MTO,Paving,ACTIVE,13/01/2025,2025-03-15,"2,686,400.00",001292,Aggregates
+25-1169,Richmond parking lot paving,Township of Beckwith,Paving,ACTIVE,02/02/2025,2025-11-28,"6,040,300.00",1301,Land Development
+25-1032,Hwy 15 granular supply,MTO,Aggregate Supply,ACTIVE,24/04/2025,17/01/2026,1004800,001292,Roads
+25-1131,Stittsville Coleman St bridge deck repair,Town of Carleton Place,Concrete,Active,25/02/2025,2025-06-02,"133,900.00",001292,Land Development
+251148,Almonte Queen St sewer upgrade,Mississippi Mills,Sewer and Watermain,active ,06/02/2025,19/06/2025,"2,353,000.00",001301,Land Development
+25-1193,Barrhaven Coleman St watermain replacement,Lanark County,Sewer and Watermain,ACTIVE,2025-01-24,2025-07-31,"582,300.00",1292,Municipal
+25-0917,Smiths Falls lot servicing Ph3,Mississippi Mills,Grading,ACTIVE,24/02/2025,2025-07-11,1246600.00,1282,Roads
+251008,Stittsville Moore St bridge deck repair,Township of Beckwith,Concrete,ACTIVE,2025-02-12,31/07/2025,"466,200.00",001268,Municipal
+250916,Munster foundation pours,City of Ottawa,Concrete,Active,2025-05-08,2025-07-15,"837,800.00",1268,Municipal
+25-0915,Perth site prep,City of Ottawa,Grading,active ,2025-02-07,2025-06-30,"1,016,100.00",001276,Roads
+25-1149,Almonte parking lot paving,Renfrew County,Paving,ACTIVE,2025-04-20,02/07/2025,"2,149,400.00",1290,Roads
+251071,Manotick lot servicing Ph2,MTO,Grading,Active,28/04/2025,2026-01-23,"882,700.00",1275,Roads
+25-1093,Ashton Moore St bridge deck repair,Mississippi Mills,Concrete,active ,03/04/2025,03/11/2025,579400.00,001290,Aggregates
+25-1035,Arnprior subdivision grading,Claridge Homes,Grading,ACTIVE,19/03/2025,2025-10-24,"1,676,800.00",001292,Municipal
+25-1009,Ashton Queen St curb and sidewalk,Mississippi Mills,Concrete,ACTIVE,2025-03-19,2025-10-03,"1,409,500.00",1297,Land Development
+25-1120,Manotick Moore St curb and sidewalk,Renfrew County,Concrete,Active,2025-05-03,10/02/2026,"331,000.00",1282,Land Development
+25-0910,Barrhaven Lake Ave curb and sidewalk,Mississippi Mills,Concrete,active ,08/03/2025,2025-07-11,513600.00,001272,Aggregates
+25-0907,Barrhaven subdivision grading,Private,Grading,Active,2025-01-11,2025-09-09,"2,384,900.00",001301,Land Development
+25-0929,Hwy 7 resurfacing Ph1,MTO,Paving,Active,2025-05-12,09/07/2025,4831800,1287,Land Development
+25-1153,Almonte lot servicing Ph2,Renfrew County,Grading,Active,2025-02-02,2025-06-08,"253,300.00",001292,Roads
+25-1065,Munster Queen St curb and sidewalk,Claridge Homes,Concrete,ACTIVE,2025-02-14,12/12/2025,145000,1301,Municipal
+25-1113,Henderson aggregate haul contract,Town of Perth,Aggregate Supply,Active,18/03/2025,30/01/2026,655300,1272,Municipal
+25-1186,Carleton Pl. lot servicing Ph1,City of Ottawa,Grading,Active,2025-03-26,25/07/2025,327500,1301,Land Development
+25-0961,McArthur Ave resurfacing Ph3,Private,Paving,ACTIVE,25/01/2025,08/12/2025,"1,390,700.00",1287,Land Development
+25-1001,Ashton Industrial Ave bridge deck repair,Renfrew County,Concrete,ACTIVE,2025-01-19,2025-09-14,"993,300.00",1276,Aggregates
+25-1145,Almonte foundation pours,Lanark County,Concrete,active ,2025-02-05,18/11/2025,"1,675,000.00",1301,Roads
+25-0919,Kanata Moore St storm outfall,Private,Sewer and Watermain,ACTIVE,2025-02-24,2025-06-07,1728900,001282,Roads
+25-1011,Smiths Falls parking lot paving,Tamarack Homes,Paving,ACTIVE,2025-02-13,16/07/2025,"2,632,800.00",1292,Land Development
+25-1021,Jinkinson aggregate haul contract,Town of Carleton Place,Aggregate Supply,ACTIVE,16/04/2025,2025-12-04,2546300.00,001275,Roads
+250965,Richmond Mill St watermain replacement,Private,Sewer and Watermain,ACTIVE,20/01/2025,03/03/2025,"1,851,900.00",1279,Municipal
+25-0950,Smiths Falls Mill St storm outfall,Township of Beckwith,Sewer and Watermain,Active,2025-01-20,11/04/2025,3980700.00,001275,Land Development
+241127,Barrhaven Industrial Ave curb and sidewalk,Renfrew County,Concrete,Active,12/01/2024,28/08/2024,"1,370,400.00",001275,Land Development
+24-1046,Manotick parking lot paving,Town of Carleton Place,Paving,Active,2024-10-05,2025-05-13,6238300.00,1290,Aggregates
+24-0982,Stittsville lot servicing Ph1,Mississippi Mills,Grading,ACTIVE,26/02/2024,03/10/2024,1380100,1297,Roads
+24-1021,Barrhaven Moore St storm outfall,City of Ottawa,Sewer and Watermain,ACTIVE,03/10/2024,2025-06-14,2098500,1282,Aggregates
+24-0946,Manotick lot servicing Ph4,Mississippi Mills,Grading,Closed,2024-02-28,21/12/2024,"1,790,600.00",001292,Land Development
+24-1080,Perth Coleman St curb and sidewalk,MTO,Concrete,closed ,26/10/2024,13/09/2025,544200,1272,Municipal
+24-1177,Perth parking lot paving,Minto Communities,Paving,closed ,17/05/2024,2024-07-20,"1,688,400.00",001268,Aggregates
+241097,Bridge St mill and pave,Private,Paving,CLOSED,17/05/2024,19/01/2025,"5,749,000.00",001292,Municipal
+24-1043,Carleton Pl. Mill St sewer upgrade,Town of Perth,Sewer and Watermain,CLOSED,13/12/2024,19/08/2025,"1,238,600.00",1276,Roads
+24-1101,Carleton Pl. Lake Ave watermain replacement,City of Ottawa,Sewer and Watermain,CLOSED,2024-06-15,2025-02-02,683600.00,001272,Roads
+24-0994,Smiths Falls lot servicing Ph4,Claridge Homes,Grading,Closed,13/07/2024,10/09/2024,"1,174,900.00",1290,Land Development
+24-1019,Barrhaven Coleman St storm outfall,Town of Carleton Place,Sewer and Watermain,closed ,19/12/2024,2025-01-24,424300.00,001292,Municipal
+24-0906,Richmond Coleman St bridge deck repair,Claridge Homes,Concrete,Closed,2024-03-21,11/12/2024,"1,547,700.00",1292,Land Development
+241187,Carp Rd granular supply,Township of Beckwith,Aggregate Supply,CLOSED,2024-09-08,23/04/2025,"1,388,600.00",1297,Land Development
+24-1135,Bridge St granular supply,Township of Beckwith,Aggregate Supply,closed ,2024-04-02,11/02/2025,1320900,001279,Roads
+24-1112,Richmond Victoria St curb and sidewalk,Town of Perth,Concrete,closed ,2024-05-18,2025-01-15,"454,400.00",001292,Roads
+24-1007,Richmond foundation pours,Private,Concrete,CLOSED,15/06/2024,29/01/2025,"690,700.00",1292,Municipal
+24-0938,Henderson aggregate haul contract,Minto Communities,Aggregate Supply,Closed,2024-07-01,2024-10-19,"1,855,600.00",1292,Aggregates
+24-1000,Ashton Station Rd granular supply,Town of Carleton Place,Aggregate Supply,CLOSED,28/08/2024,14/04/2025,825800.00,001279,Land Development
+24-1175,Richmond subdivision grading,Lanark County,Grading,CLOSED,2024-07-05,26/09/2024,"194,100.00",001290,Land Development
+25-1201,Ashton Station Rd culvert replacement,Township of Beckwith,Sewer and Watermain,active ,2025-06-09,15/08/2025,"612,400.00",1297,Municipal

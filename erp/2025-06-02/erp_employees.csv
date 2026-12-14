@@ -1,0 +1,401 @@
+employee_id,first_name,last_name,trade_class,licence_class,union_local,hire_date,emp_status
+001155,Ryan,Dunlop,Pipe Layer,G,IUOE 793,1992-05-26,ACTIVE
+1263,Tyler,Lévesque,Superintendent,G,IUOE 793,04/07/1991,ACTIVE
+685,Chris,Murphy,Truck Driver AZ,AZ,Non-union,05/04/2004,active 
+000321,Gaétan,Hall,Labourer,G,Teamsters 91,1993-03-27,ACTIVE
+000911,Chris,Doyle,Truck Driver DZ,DZ,Teamsters 91,01/12/1989,active
+000177,Dan,Campbell,Labourer,G,LIUNA 527,1996-11-17,active
+1096,René,McLaren,Concrete Finisher,G,Teamsters 91,28/02/2013,ACTIVE
+001256,Tariq,McLaren,Superintendent,G,Non-union,1992-08-09,ACTIVE
+826,Owen,Bélanger,Truck Driver DZ,DZ,LIUNA 527,2007-04-07,active
+000350,Tariq,Singh,Labourer,G,IUOE 793,09/09/2005,terminated
+1107,Tariq,Charbonneau,Concrete Finisher,G,LIUNA 527,2024-12-18,ACTIVE
+001003,Josée,Gill,Foreman,DZ,LIUNA 527,2005-06-23,Active
+000574,Carlos,Hutchison,Equipment Operator,DZ,IUOE 793,21/05/2013,active
+000539,Kevin,Hutchison,Equipment Operator,DZ,Non-union,1995-06-03,active
+000527,Dan,Taylor,Equipment Operator,DZ,Teamsters 91,2022-11-01,active 
+001272,Stéphane,Brown,Project Manager,G,IUOE 793,2007-06-21,active
+105,Priya,Hall,Labourer,G,Non-union,2005-10-25,active
+269,Wei,Thériault,Labourer,G,IUOE 793,20/11/1989,ACTIVE
+000565,Kevin,Lévesque,Equipment Operator,DZ,LIUNA 527,22/11/2000,Active
+001296,Dave,Kerr,Project Manager,G,Teamsters 91,2015-05-24,active 
+000160,Paul,Boisvert,Labourer,G,Non-union,01/12/2021,Active
+001116,Tom,Boisvert,Concrete Finisher,G,Non-union,2006-10-17,ON LEAVE
+000213,Mike,Singh,Labourer,G,LIUNA 527,1994-12-27,active
+000333,Mike,Sandhu,Labourer,G,IUOE 793,1999-09-27,ACTIVE
+247,Mark,Haddad,Labourer,G,Teamsters 91,22/10/1998,ACTIVE
+001059,Paul,Brown,Asphalt Raker,G,Non-union,1989-04-24,ACTIVE
+000838,Marc,Doyle,Truck Driver DZ,DZ,IUOE 793,09/03/2025,Active
+1235,Sarah,Nguyen,Heavy Duty Mechanic,DZ,Teamsters 91,1997-05-13,Active
+642,Tom,Gélinas,Equipment Operator,G,IUOE 793,1993-07-08,active 
+728,Kyle,O'Brien,Truck Driver AZ,AZ,IUOE 793,26/08/2011,Active
+000334,Marc,Lévesque,Labourer,G,Non-union,22/09/1994,Active
+001021,Owen,McLaren,Asphalt Raker,G,Non-union,2009-07-12,ACTIVE
+000476,Hélène,Haddad,Equipment Operator,G,LIUNA 527,2008-05-18,ACTIVE
+817,Stéphane,Anderson,Truck Driver AZ,AZ,Teamsters 91,1997-08-10,active 
+732,Josée,Hutchison,Truck Driver AZ,AZ,LIUNA 527,25/03/2021,ACTIVE
+000219,Matt,O'Brien,Labourer,G,IUOE 793,03/03/2011,ACTIVE
+000720,Steve,Kerr,Truck Driver AZ,AZ,LIUNA 527,2015-12-16,Active
+000460,Jen,Gill,Equipment Operator,G,LIUNA 527,1992-02-24,ACTIVE
+001225,Mike,Taylor,Heavy Duty Mechanic,DZ,IUOE 793,2020-04-01,ACTIVE
+1051,Sarah,Gélinas,Asphalt Raker,G,LIUNA 527,13/05/2014,active 
+000940,Nathan,Thériault,Foreman,DZ,Teamsters 91,1989-03-12,ACTIVE
+265,Jeff,Smith,Labourer,G,Non-union,2000-05-08,ACTIVE
+000482,Mélanie,Young,Equipment Operator,G,LIUNA 527,11/06/1992,active
+887,Tariq,Gélinas,Truck Driver DZ,DZ,LIUNA 527,2012-07-06,Active
+000251,René,Wilson,Labourer,G,Teamsters 91,1994-01-03,Active
+000260,Paul,Stewart,Labourer,G,IUOE 793,2008-06-14,active 
+001171,Gurpreet,Taylor,Pipe Layer,G,Non-union,05/07/2017,Active
+001063,Owen,Kennedy,Asphalt Raker,G,LIUNA 527,14/04/2025,ACTIVE
+736,Mélanie,McLaren,Truck Driver AZ,AZ,Teamsters 91,2000-03-20,ACTIVE
+000316,Mélanie,O'Brien,Labourer,G,IUOE 793,1995-11-04,active
+1232,Tom,Doyle,Heavy Duty Mechanic,G,LIUNA 527,2011-01-17,ACTIVE
+000600,Paul,Lapointe,Equipment Operator,G,Non-union,2004-02-28,active
+000508,Mark,Lévesque,Equipment Operator,DZ,IUOE 793,2017-04-09,Active
+000141,Mélanie,Dunlop,Labourer,G,Teamsters 91,2013-01-01,Active
+000570,Kyle,MacDonald,Equipment Operator,DZ,Non-union,15/08/2015,active
+000931,Hélène,Gélinas,Foreman,DZ,Non-union,03/08/1998,Active
+000745,René,Fraser,Truck Driver AZ,AZ,LIUNA 527,2024-11-17,ACTIVE
+000577,Dan,Anderson,Equipment Operator,G,IUOE 793,2002-05-13,active
+001292,Mark,Reid,Project Manager,G,LIUNA 527,1998-12-28,ACTIVE
+001176,Jason,Rodrigues,Pipe Layer,G,Non-union,1995-11-03,ACTIVE
+000815,Owen,Brunet,Truck Driver AZ,AZ,IUOE 793,22/08/2001,Active
+000172,Carlos,Wilson,Labourer,G,Teamsters 91,04/04/2018,active 
+001145,Kevin,Boisvert,Concrete Finisher,G,Teamsters 91,1992-04-20,active
+709,Owen,Murphy,Truck Driver AZ,AZ,Teamsters 91,02/01/2025,on leave
+1143,Ryan,Taylor,Concrete Finisher,G,LIUNA 527,26/01/2009,active 
+000848,Priya,Hutchison,Truck Driver DZ,DZ,Non-union,2011-06-04,Active
+978,Josée,Thériault,Foreman,DZ,IUOE 793,27/12/2002,Active
+000801,Mike,Doyle,Truck Driver AZ,AZ,LIUNA 527,04/07/2001,Active
+990,André,Fraser,Foreman,DZ,LIUNA 527,26/07/1992,ACTIVE
+410,Josée,Wilson,Labourer,G,Teamsters 91,2020-09-12,ACTIVE
+716,Stéphane,Kennedy,Truck Driver AZ,AZ,Non-union,2005-07-19,ACTIVE
+000426,Rob,Anderson,Equipment Operator,G,LIUNA 527,24/09/2020,active
+000735,Amanda,Lalonde,Truck Driver AZ,AZ,Teamsters 91,2022-01-26,ACTIVE
+000917,Steve,Charbonneau,Truck Driver DZ,DZ,Teamsters 91,1997-03-09,Active
+000605,Wei,Wilson,Equipment Operator,G,LIUNA 527,1988-09-25,active
+000195,Amanda,Boisvert,Labourer,G,Non-union,01/11/1990,active
+001109,Kyle,McLaren,Concrete Finisher,G,LIUNA 527,2016-03-23,ACTIVE
+000764,Matt,Scott,Truck Driver AZ,AZ,LIUNA 527,1991-02-16,active
+001237,Amanda,Gélinas,Heavy Duty Mechanic,DZ,Teamsters 91,2014-02-12,ACTIVE
+216,Kevin,Lalonde,Labourer,G,IUOE 793,21/03/1992,Active
+1007,Jeff,Haddad,Foreman,G,IUOE 793,16/03/1998,on leave
+001009,Wei,McLaren,Foreman,G,Teamsters 91,03/12/1989,ACTIVE
+000953,René,Fraser,Foreman,DZ,IUOE 793,2005-07-20,active
+000678,Tariq,Dunlop,Truck Driver AZ,AZ,Teamsters 91,2010-12-07,Active
+000323,Ahmed,Taylor,Labourer,G,Teamsters 91,12/07/2008,ACTIVE
+000852,Marc,Kennedy,Truck Driver DZ,DZ,IUOE 793,2008-08-14,ACTIVE
+000359,Dave,Kennedy,Labourer,G,IUOE 793,2002-10-07,ACTIVE
+650,Sarah,Wilson,Equipment Operator,DZ,Non-union,14/10/1993,ACTIVE
+000364,Owen,Singh,Labourer,G,LIUNA 527,2018-09-06,ACTIVE
+000782,Hélène,Hall,Truck Driver AZ,AZ,Teamsters 91,1994-04-25,ACTIVE
+000853,Owen,Chen,Truck Driver DZ,DZ,Teamsters 91,24/08/2003,ACTIVE
+000655,Stéphane,Stewart,Truck Driver AZ,AZ,Teamsters 91,2007-05-28,ACTIVE
+000562,Sylvie,Haddad,Equipment Operator,G,Teamsters 91,2002-04-22,ACTIVE
+001124,Jason,Ross,Concrete Finisher,G,IUOE 793,2007-10-26,Active
+000518,Stéphane,Lévesque,Equipment Operator,G,LIUNA 527,2010-11-20,active
+001252,Gurpreet,Nguyen,Superintendent,G,LIUNA 527,1993-04-06,ACTIVE
+000191,Mark,Campbell,Labourer,G,Teamsters 91,1990-08-18,ACTIVE
+001069,Ahmed,Brunet,Asphalt Raker,G,IUOE 793,2011-03-21,ACTIVE
+984,Harjit,Lalonde,Foreman,G,LIUNA 527,1998-03-22,ACTIVE
+189,Sylvie,Taylor,Labourer,G,IUOE 793,2002-06-17,ACTIVE
+001078,Marc,Sandhu,Asphalt Raker,G,Teamsters 91,2001-10-27,active
+413,Paul,Anderson,Labourer,G,Non-union,2016-04-16,active
+392,Jason,Singh,Labourer,G,LIUNA 527,1998-10-02,active
+000935,Mélanie,O'Brien,Foreman,DZ,IUOE 793,05/12/2018,Active
+000186,Carlos,O'Brien,Labourer,G,IUOE 793,13/01/2022,ACTIVE
+000200,Dave,Gélinas,Labourer,G,Non-union,2024-05-06,active
+1111,Marc,Ross,Concrete Finisher,G,Non-union,1990-07-14,Active
+000909,Carlos,Bélanger,Truck Driver DZ,DZ,LIUNA 527,17/12/2003,ACTIVE
+000682,Mike,O'Brien,Truck Driver AZ,AZ,Non-union,28/05/1996,Active
+701,Steve,Brown,Truck Driver AZ,AZ,Non-union,2024-07-19,TERMINATED
+1046,Matt,Hall,Asphalt Raker,G,LIUNA 527,20/07/1989,ACTIVE
+1290,Harjit,Charbonneau,Project Manager,G,IUOE 793,22/03/1989,Active
+000198,Josée,Murphy,Labourer,G,IUOE 793,14/04/2016,active
+001207,Priya,Hutchison,Heavy Duty Mechanic,DZ,IUOE 793,1996-07-20,Active
+000137,Stéphane,Reid,Labourer,G,Teamsters 91,1998-10-21,ACTIVE
+000402,André,Gill,Labourer,G,Teamsters 91,1996-06-24,active
+000638,Josée,Singh,Equipment Operator,G,Teamsters 91,2024-08-05,ACTIVE
+000501,Rob,Rodrigues,Equipment Operator,DZ,Non-union,2015-01-19,ACTIVE
+284,Priya,MacDonald,Labourer,G,Non-union,2012-02-11,active
+000114,Paul,Murphy,Labourer,G,Teamsters 91,19/08/1998,active
+906,Sylvie,Boisvert,Truck Driver DZ,DZ,LIUNA 527,22/05/1993,Active
+001196,Tyler,Thériault,Pipe Layer,G,IUOE 793,2024-07-17,active
+752,Josée,Kerr,Truck Driver AZ,AZ,Teamsters 91,2023-06-26,ACTIVE
+647,Matt,MacDonald,Equipment Operator,DZ,LIUNA 527,2025-04-14,ACTIVE
+422,Ryan,McLaren,Equipment Operator,G,Non-union,23/11/1992,Active
+000708,Matt,Dunlop,Truck Driver AZ,AZ,IUOE 793,16/04/1996,active
+000573,René,Lalonde,Equipment Operator,DZ,IUOE 793,1995-10-28,ACTIVE
+353,Harjit,Doyle,Labourer,G,Non-union,2010-01-05,ON LEAVE
+673,Liam,Kennedy,Truck Driver AZ,AZ,LIUNA 527,1995-07-26,Active
+000443,Tyler,Thériault,Equipment Operator,DZ,Non-union,2000-06-10,ACTIVE
+001036,Liam,Sandhu,Asphalt Raker,G,LIUNA 527,2020-08-23,active 
+1228,Tyler,Fraser,Heavy Duty Mechanic,G,Teamsters 91,2012-05-03,Active
+824,Steve,Côté,Truck Driver DZ,DZ,LIUNA 527,2024-11-25,active
+001258,Dave,Campbell,Superintendent,G,LIUNA 527,14/10/2000,ACTIVE
+000179,Hélène,Brunet,Labourer,G,Teamsters 91,17/09/2000,ACTIVE
+1129,Mike,Kerr,Concrete Finisher,G,LIUNA 527,22/09/2015,Active
+000299,Rob,Charbonneau,Labourer,G,Teamsters 91,24/01/1993,Active
+000581,Rob,McLaren,Equipment Operator,DZ,Non-union,10/11/1995,ACTIVE
+001282,Tom,Kennedy,Project Manager,G,IUOE 793,14/05/2006,Active
+1206,Chris,Gélinas,Pipe Layer,G,Teamsters 91,2014-10-23,Active
+000698,Ryan,O'Brien,Truck Driver AZ,AZ,Teamsters 91,2006-12-17,ACTIVE
+1163,Tyler,MacDonald,Pipe Layer,G,Non-union,24/09/2020,active
+000922,Mark,Ross,Foreman,G,Teamsters 91,1994-04-14,Active
+000552,Steve,Lalonde,Equipment Operator,DZ,Non-union,14/01/2024,Active
+001072,Liam,Thériault,Asphalt Raker,G,IUOE 793,2023-04-24,ACTIVE
+000224,Harjit,Murphy,Labourer,G,IUOE 793,17/04/1989,Active
+712,Paul,Chen,Truck Driver AZ,AZ,LIUNA 527,2019-09-04,ACTIVE
+000302,Hélène,Gill,Labourer,G,Non-union,14/04/2025,ACTIVE
+613,Luc,O'Brien,Equipment Operator,G,Teamsters 91,25/12/2022,ACTIVE
+000415,Steve,Lapointe,Equipment Operator,DZ,Non-union,1989-03-17,ACTIVE
+937,Mike,MacDonald,Foreman,DZ,Non-union,28/05/2009,active
+920,Marc,Gill,Foreman,DZ,IUOE 793,07/01/2001,Active
+792,Rob,Kennedy,Truck Driver AZ,AZ,LIUNA 527,17/04/1991,ACTIVE
+536,Matt,Murphy,Equipment Operator,DZ,Non-union,12/10/1999,Active
+1042,Ahmed,Lapointe,Asphalt Raker,G,IUOE 793,1998-06-14,Active
+001221,Marc,Brunet,Heavy Duty Mechanic,DZ,Teamsters 91,28/10/2004,ACTIVE
+000222,Sylvie,Doyle,Labourer,G,IUOE 793,11/11/2013,ACTIVE
+001297,Brad,Young,Project Manager,G,IUOE 793,2006-06-25,ACTIVE
+234,Hélène,O'Brien,Labourer,G,LIUNA 527,06/10/2013,ACTIVE
+418,Marc,Boisvert,Equipment Operator,G,LIUNA 527,10/07/2007,Active
+000449,Owen,Fraser,Equipment Operator,G,Non-union,2016-07-04,ACTIVE
+867,Nathan,Brown,Truck Driver DZ,DZ,Teamsters 91,27/06/2007,ACTIVE
+000901,Mélanie,Murphy,Truck Driver DZ,DZ,Teamsters 91,04/04/2016,Active
+000156,Owen,Côté,Labourer,G,Non-union,06/06/2000,active 
+000403,René,Brown,Labourer,G,Non-union,25/10/2011,ACTIVE
+811,Mike,Haddad,Truck Driver AZ,AZ,Teamsters 91,11/09/2008,Active
+1139,Jason,Lapointe,Concrete Finisher,G,Teamsters 91,10/01/2004,ACTIVE
+000399,Paul,Singh,Labourer,G,IUOE 793,01/07/2002,ACTIVE
+000231,Nathan,Lalonde,Labourer,G,Teamsters 91,20/12/2017,active 
+000784,Gurpreet,Kennedy,Truck Driver AZ,AZ,LIUNA 527,2020-11-18,active
+000555,Matt,Boisvert,Equipment Operator,G,LIUNA 527,06/05/2006,active
+721,Luc,McLaren,Truck Driver AZ,AZ,LIUNA 527,1999-08-23,ACTIVE
+000969,Gaétan,Sandhu,Foreman,DZ,IUOE 793,1997-11-27,active
+000624,Luc,Hall,Equipment Operator,G,Teamsters 91,2006-05-14,terminated
+000459,Marc,Ross,Equipment Operator,G,LIUNA 527,2023-10-11,active
+503,Luc,Sandhu,Equipment Operator,DZ,LIUNA 527,1998-06-08,ACTIVE
+000306,Sylvie,Reid,Labourer,G,Non-union,1996-07-24,Active
+000438,Jason,Lévesque,Equipment Operator,G,Non-union,2012-01-13,Active
+000636,Liam,Hall,Equipment Operator,DZ,Non-union,2002-11-28,Active
+778,Marc,Brunet,Truck Driver AZ,AZ,Teamsters 91,26/07/1991,ACTIVE
+431,Paul,Dunlop,Equipment Operator,DZ,IUOE 793,2014-10-17,Active
+000694,Luc,Nguyen,Truck Driver AZ,AZ,LIUNA 527,27/08/2013,ACTIVE
+1250,Gurpreet,O'Brien,Superintendent,G,IUOE 793,2012-01-16,ACTIVE
+000362,Harjit,Anderson,Labourer,G,Non-union,25/07/1991,ACTIVE
+000979,Kyle,Gill,Foreman,DZ,LIUNA 527,19/11/1991,ACTIVE
+608,Steve,Lapointe,Equipment Operator,G,IUOE 793,01/07/2008,ACTIVE
+394,Rob,Chen,Labourer,G,Non-union,03/08/1998,active
+001135,Jeff,Lalonde,Concrete Finisher,G,Non-union,06/05/2009,ACTIVE
+000345,Hélène,Rodrigues,Labourer,G,LIUNA 527,19/01/1997,ACTIVE
+000875,René,Boisvert,Truck Driver DZ,DZ,Non-union,08/07/2023,ACTIVE
+001159,Nathan,Reid,Pipe Layer,G,IUOE 793,2016-01-18,Active
+000534,Gurpreet,Scott,Equipment Operator,DZ,Non-union,15/05/1997,active
+000171,Kyle,Brown,Labourer,G,Non-union,2008-02-23,active 
+480,Amanda,Bélanger,Equipment Operator,G,IUOE 793,09/03/2016,ACTIVE
+001000,Mélanie,Côté,Foreman,G,IUOE 793,1997-04-15,active
+001275,Harjit,Doyle,Project Manager,G,LIUNA 527,2011-05-22,ACTIVE
+000770,Tyler,Brown,Truck Driver AZ,AZ,Non-union,17/10/1997,ACTIVE
+001216,Carlos,Kerr,Heavy Duty Mechanic,G,LIUNA 527,03/07/2014,active
+164,Ryan,Singh,Labourer,G,Non-union,17/01/2025,ACTIVE
+000451,Ahmed,Lévesque,Equipment Operator,G,Teamsters 91,2016-03-04,ACTIVE
+956,Rob,Smith,Foreman,DZ,Non-union,10/02/1994,active
+000253,Sylvie,Young,Labourer,G,Non-union,23/05/2012,active 
+001246,Luc,Bélanger,Superintendent,G,Non-union,1996-12-11,ACTIVE
+492,Wei,Lévesque,Equipment Operator,DZ,LIUNA 527,2023-06-02,ACTIVE
+000892,Carlos,Séguin,Truck Driver DZ,DZ,Non-union,2019-03-18,TERMINATED
+309,Jeff,McLaren,Labourer,G,LIUNA 527,1995-11-16,ACTIVE
+000899,Gaétan,Young,Truck Driver DZ,DZ,LIUNA 527,2013-09-26,active
+159,Mark,Sandhu,Labourer,G,IUOE 793,2018-06-28,ACTIVE
+000742,Hélène,McLaren,Truck Driver AZ,AZ,Non-union,2021-01-26,ACTIVE
+000547,Gurpreet,O'Brien,Equipment Operator,G,IUOE 793,1994-05-18,active
+000810,Stéphane,Nguyen,Truck Driver AZ,AZ,LIUNA 527,1993-09-19,active
+000756,Tom,Chen,Truck Driver AZ,AZ,Non-union,08/11/2015,Active
+000456,Mark,Reid,Equipment Operator,G,Teamsters 91,14/12/2015,ACTIVE
+000877,Steve,Sandhu,Truck Driver DZ,DZ,Non-union,19/04/2005,Active
+000367,Mark,Lévesque,Labourer,G,Non-union,28/02/1990,ACTIVE
+000126,Mike,Taylor,Labourer,G,Teamsters 91,2022-10-15,active 
+001019,Tariq,Reid,Asphalt Raker,G,Teamsters 91,1989-07-24,Active
+000632,Ahmed,O'Brien,Equipment Operator,G,Non-union,2001-10-23,ACTIVE
+000340,Hélène,Séguin,Labourer,G,LIUNA 527,10/04/2025,active
+000960,Tariq,Young,Foreman,G,Teamsters 91,27/11/2002,ACTIVE
+000546,Sarah,Gélinas,Equipment Operator,DZ,Teamsters 91,22/09/2010,ACTIVE
+835,Sarah,Kennedy,Truck Driver DZ,DZ,Teamsters 91,28/04/2010,Active
+297,Wei,Lalonde,Labourer,G,LIUNA 527,11/07/2019,ACTIVE
+000441,Mélanie,Ross,Equipment Operator,DZ,LIUNA 527,02/03/2019,ACTIVE
+001168,Owen,Haddad,Pipe Layer,G,Teamsters 91,2006-06-09,ACTIVE
+000761,Luc,Dunlop,Truck Driver AZ,AZ,Non-union,1997-04-19,active
+000991,Ahmed,Hutchison,Foreman,G,LIUNA 527,08/03/1994,active
+000986,Gaétan,Fraser,Foreman,DZ,Teamsters 91,26/11/2018,active 
+330,Mélanie,Kerr,Labourer,G,Non-union,2006-06-26,active
+1242,Gurpreet,Fraser,Heavy Duty Mechanic,DZ,IUOE 793,2013-01-26,ACTIVE
+1031,Jen,Murphy,Asphalt Raker,G,LIUNA 527,2022-05-22,ACTIVE
+1185,Priya,Taylor,Pipe Layer,G,Non-union,02/08/2001,Active
+665,Mélanie,Rodrigues,Truck Driver AZ,AZ,Non-union,27/04/1999,Active
+1157,Carlos,Haddad,Pipe Layer,G,IUOE 793,17/06/2019,ACTIVE
+146,Tom,Singh,Labourer,G,IUOE 793,2018-01-23,active 
+001224,Tariq,Hall,Heavy Duty Mechanic,G,Teamsters 91,2021-04-28,ACTIVE
+000556,Jason,Charbonneau,Equipment Operator,DZ,LIUNA 527,1993-09-13,ACTIVE
+264,Carlos,Campbell,Labourer,G,Teamsters 91,02/01/2010,active 
+000805,Mike,Anderson,Truck Driver AZ,AZ,IUOE 793,1990-11-22,ACTIVE
+000464,Rob,Singh,Equipment Operator,G,IUOE 793,21/05/1994,ACTIVE
+1182,Tom,O'Brien,Pipe Layer,G,Teamsters 91,26/02/2004,Active
+670,Mike,Reid,Truck Driver AZ,AZ,Teamsters 91,2017-10-22,ACTIVE
+001067,Tyler,MacDonald,Asphalt Raker,G,LIUNA 527,2014-08-17,Active
+000832,Amanda,Doyle,Truck Driver DZ,DZ,Non-union,2005-06-01,active 
+000999,Marc,Reid,Foreman,DZ,Teamsters 91,23/02/2020,ACTIVE
+108,Wei,Brown,Labourer,G,LIUNA 527,2007-06-25,active
+000471,Rob,Wilson,Equipment Operator,DZ,LIUNA 527,14/04/2025,active
+000167,Steve,Fraser,Labourer,G,Non-union,2018-05-27,Active
+000803,Kevin,MacDonald,Truck Driver AZ,AZ,IUOE 793,2005-05-14,ACTIVE
+000688,Mélanie,Hutchison,Truck Driver AZ,AZ,Teamsters 91,2011-09-01,active 
+000596,Mike,Wilson,Equipment Operator,G,Non-union,2008-10-28,active 
+001089,Amanda,Scott,Concrete Finisher,G,IUOE 793,2018-07-15,Active
+000238,Jeff,Anderson,Labourer,G,IUOE 793,2009-07-10,ACTIVE
+151,Tyler,Dunlop,Labourer,G,Teamsters 91,1992-08-10,Active
+000681,Josée,Boisvert,Truck Driver AZ,AZ,LIUNA 527,27/10/2009,ACTIVE
+000109,Stéphane,Sandhu,Labourer,G,Teamsters 91,02/11/1996,ACTIVE
+1100,Dan,Charbonneau,Concrete Finisher,G,LIUNA 527,2001-07-14,TERMINATED
+1133,Dan,Charbonneau,Concrete Finisher,G,Non-union,10/08/1999,ACTIVE
+000843,Josée,Singh,Truck Driver DZ,DZ,IUOE 793,2020-09-07,ACTIVE
+000143,Steve,O'Brien,Labourer,G,Teamsters 91,1999-04-06,ACTIVE
+000294,Tyler,Stewart,Labourer,G,LIUNA 527,18/06/1994,Active
+1199,André,Gill,Pipe Layer,G,Teamsters 91,1994-09-07,ACTIVE
+001128,Dave,Gélinas,Concrete Finisher,G,Non-union,2025-04-14,ACTIVE
+000669,Dave,Murphy,Truck Driver AZ,AZ,Teamsters 91,03/01/1990,ACTIVE
+001287,Kevin,Brown,Project Manager,G,Teamsters 91,10/12/2006,ACTIVE
+749,Hélène,Brunet,Truck Driver AZ,AZ,Non-union,08/04/2014,Active
+000386,Jeff,Sandhu,Labourer,G,Non-union,2015-12-23,Active
+870,André,MacDonald,Truck Driver DZ,DZ,LIUNA 527,2002-02-18,Active
+000897,Dan,Thériault,Truck Driver DZ,DZ,LIUNA 527,18/05/1998,Active
+000243,Gaétan,McLaren,Labourer,G,Non-union,19/04/2010,ACTIVE
+001050,Sarah,Hutchison,Asphalt Raker,G,LIUNA 527,2020-06-24,ACTIVE
+497,Luc,O'Brien,Equipment Operator,G,Non-union,1996-09-15,Active
+001033,Liam,Hutchison,Asphalt Raker,G,IUOE 793,2010-10-16,ACTIVE
+310,Nathan,McLaren,Labourer,G,LIUNA 527,1998-02-14,ACTIVE
+000884,Marc,Campbell,Truck Driver DZ,DZ,Teamsters 91,26/08/2014,Active
+000929,Mike,Gill,Foreman,DZ,LIUNA 527,2015-05-02,ACTIVE
+000372,Amanda,Taylor,Labourer,G,Teamsters 91,27/03/1988,ACTIVE
+513,Owen,Brown,Equipment Operator,DZ,LIUNA 527,2008-11-23,ACTIVE
+000863,Mike,Boisvert,Truck Driver DZ,DZ,IUOE 793,28/05/2001,ACTIVE
+000434,Owen,Haddad,Equipment Operator,DZ,IUOE 793,23/07/2010,ACTIVE
+000610,Sylvie,Doyle,Equipment Operator,G,Non-union,1995-09-07,ACTIVE
+116,Mark,Reid,Labourer,G,Non-union,2024-08-21,Active
+660,Mélanie,Côté,Truck Driver AZ,AZ,Non-union,28/01/2009,ACTIVE
+000798,Mark,Côté,Truck Driver AZ,AZ,Non-union,18/01/1996,active
+000860,Tom,Murphy,Truck Driver DZ,DZ,IUOE 793,2010-11-26,ACTIVE
+473,Liam,Anderson,Equipment Operator,G,Non-union,1999-10-11,active
+619,Mélanie,Wilson,Equipment Operator,G,IUOE 793,28/06/1995,Active
+530,Sylvie,Singh,Equipment Operator,G,IUOE 793,2024-12-14,Active
+000427,Marc,Côté,Equipment Operator,G,Teamsters 91,2018-09-21,Active
+000487,Rob,Hall,Equipment Operator,DZ,Teamsters 91,03/06/2021,ACTIVE
+000973,Tyler,Fraser,Foreman,G,LIUNA 527,24/05/2025,Active
+000149,Jeff,Campbell,Labourer,G,Non-union,2003-11-03,Active
+001167,Priya,Gélinas,Pipe Layer,G,LIUNA 527,2021-10-28,Active
+961,Mélanie,Chen,Foreman,DZ,IUOE 793,2000-04-10,active
+001024,Mélanie,Scott,Asphalt Raker,G,Teamsters 91,2018-12-08,ACTIVE
+000831,Mike,Boisvert,Truck Driver DZ,DZ,LIUNA 527,28/08/2018,active 
+1104,Priya,Reid,Concrete Finisher,G,IUOE 793,1995-08-25,ACTIVE
+515,Kyle,Fraser,Equipment Operator,DZ,Teamsters 91,1991-09-02,active
+227,Priya,Thériault,Labourer,G,LIUNA 527,16/01/1988,active
+000133,Matt,Gélinas,Labourer,G,Teamsters 91,2019-03-11,active
+000773,Tariq,Fraser,Truck Driver AZ,AZ,LIUNA 527,2014-01-25,ACTIVE
+000925,Hélène,Ross,Foreman,G,LIUNA 527,1997-08-13,Terminated
+001092,Chris,Gélinas,Concrete Finisher,G,Non-union,2012-02-20,ACTIVE
+001076,Wei,Young,Asphalt Raker,G,LIUNA 527,2016-06-20,ACTIVE
+001276,Jeff,Sandhu,Project Manager,G,LIUNA 527,1995-11-16,Active
+000949,Josée,Doyle,Foreman,G,Non-union,15/12/2015,active
+000286,Priya,Lapointe,Labourer,G,Non-union,1998-02-03,ACTIVE
+202,Jeff,Lapointe,Labourer,G,IUOE 793,20/10/1991,Active
+001301,Priya,Young,Project Manager,G,LIUNA 527,07/06/2017,active
+627,Sylvie,Nguyen,Equipment Operator,G,Teamsters 91,01/11/2018,ACTIVE
+000314,Owen,Ross,Labourer,G,Teamsters 91,1999-07-01,ACTIVE
+000881,Sylvie,Gill,Truck Driver DZ,DZ,LIUNA 527,2013-04-17,ACTIVE
+767,Dave,Lévesque,Truck Driver AZ,AZ,IUOE 793,2019-04-23,ACTIVE
+000846,Carlos,Ross,Truck Driver DZ,DZ,Teamsters 91,2014-01-05,ACTIVE
+000374,Tom,Hutchison,Labourer,G,IUOE 793,2021-04-01,Active
+348,Kevin,McLaren,Labourer,G,Non-union,10/12/2023,Active
+000889,Stéphane,Lévesque,Truck Driver DZ,DZ,Non-union,01/09/2022,ACTIVE
+000653,Josée,Kerr,Equipment Operator,DZ,IUOE 793,2022-08-07,active
+001119,Matt,Taylor,Concrete Finisher,G,Teamsters 91,2010-12-09,ACTIVE
+000388,Kevin,Haddad,Labourer,G,Teamsters 91,2010-03-01,ACTIVE
+000378,Kevin,Murphy,Labourer,G,Non-union,1996-12-02,ACTIVE
+1148,Luc,Brunet,Pipe Layer,G,LIUNA 527,09/08/1990,active 
+000123,Sylvie,Bélanger,Labourer,G,Teamsters 91,04/10/2023,active
+001055,Sarah,Lalonde,Asphalt Raker,G,IUOE 793,2004-09-09,Terminated
+001178,Priya,Stewart,Pipe Layer,G,Non-union,2010-08-14,ACTIVE
+182,Tariq,Scott,Labourer,G,LIUNA 527,2024-01-07,ON LEAVE
+000725,Owen,Singh,Truck Driver AZ,AZ,IUOE 793,2005-12-23,active 
+000274,Harjit,Hutchison,Labourer,G,IUOE 793,2006-07-24,active
+486,Stéphane,Anderson,Equipment Operator,DZ,LIUNA 527,1994-08-27,ON LEAVE
+1213,Paul,Gélinas,Heavy Duty Mechanic,DZ,LIUNA 527,06/05/2004,ACTIVE
+1086,Paul,Kennedy,Asphalt Raker,G,IUOE 793,1992-01-10,Active
+000594,Mark,Murphy,Equipment Operator,G,Non-union,2018-07-23,active
+000948,Josée,Taylor,Foreman,G,Non-union,2019-06-14,ACTIVE
+587,Steve,Thériault,Equipment Operator,DZ,Non-union,2008-02-11,ACTIVE
+704,Luc,Chen,Truck Driver AZ,AZ,IUOE 793,25/11/1990,Active
+000208,Brad,Taylor,Labourer,G,LIUNA 527,2005-02-15,ACTIVE
+524,Carlos,Smith,Equipment Operator,DZ,LIUNA 527,1996-09-18,ACTIVE
+000339,Sylvie,Campbell,Labourer,G,Non-union,2015-03-03,active 
+1027,Chris,Côté,Asphalt Raker,G,LIUNA 527,2009-12-11,ACTIVE
+585,Gaétan,Lalonde,Equipment Operator,G,IUOE 793,09/03/1997,Active
+000132,Rob,Reid,Labourer,G,Non-union,13/10/1996,ACTIVE
+000522,Jeff,Singh,Equipment Operator,DZ,IUOE 793,19/07/2021,Active
+001265,Priya,Murphy,Superintendent,G,Teamsters 91,01/07/2004,active
+644,Nathan,Thériault,Equipment Operator,DZ,LIUNA 527,24/02/1988,ACTIVE
+000355,Dan,Côté,Labourer,G,Non-union,2018-10-27,Active
+001013,Wei,Scott,Foreman,DZ,Teamsters 91,2000-09-24,ACTIVE
+000663,Jen,Ross,Truck Driver AZ,AZ,Teamsters 91,03/04/1999,Active
+001244,Paul,Smith,Superintendent,G,LIUNA 527,2006-04-14,Active
+000326,Kevin,O'Brien,Labourer,G,LIUNA 527,2024-12-16,ACTIVE
+000542,Stéphane,Young,Equipment Operator,G,LIUNA 527,2004-11-01,active
+000384,Dan,MacDonald,Labourer,G,Non-union,16/10/1989,Active
+000776,Liam,Reid,Truck Driver AZ,AZ,LIUNA 527,2004-06-14,Active
+1121,Carlos,O'Brien,Concrete Finisher,G,IUOE 793,24/11/1995,active
+995,Chris,Hutchison,Foreman,DZ,IUOE 793,2007-07-21,ACTIVE
+000406,Jeff,Campbell,Labourer,G,Teamsters 91,02/09/2002,TERMINATED
+272,Ryan,Hall,Labourer,G,Non-union,08/04/2006,ACTIVE
+001082,Hélène,Dunlop,Asphalt Raker,G,IUOE 793,20/04/2014,Active
+000757,André,Charbonneau,Truck Driver AZ,AZ,Non-union,1991-02-16,Active
+001212,Dave,Kennedy,Heavy Duty Mechanic,G,LIUNA 527,2023-07-25,ACTIVE
+120,Wei,Stewart,Labourer,G,Teamsters 91,2003-01-22,ACTIVE
+000602,Mélanie,Young,Equipment Operator,DZ,IUOE 793,2019-03-13,Active
+000618,Josée,Murphy,Equipment Operator,DZ,LIUNA 527,09/09/1999,ACTIVE
+591,Harjit,Fraser,Equipment Operator,G,Non-union,2020-08-02,ACTIVE
+001016,Dan,Lalonde,Asphalt Raker,G,LIUNA 527,1990-12-10,Active
+001203,Tyler,O'Brien,Pipe Layer,G,Non-union,1997-11-06,active
+000206,Mike,Stewart,Labourer,G,IUOE 793,13/09/2009,ACTIVE
+000290,André,Campbell,Labourer,G,IUOE 793,2016-08-28,active
+001061,Tyler,Hall,Asphalt Raker,G,IUOE 793,25/08/1997,ACTIVE
+000857,Mélanie,Gill,Truck Driver DZ,DZ,Teamsters 91,1990-05-11,active
+000970,Kyle,Bélanger,Foreman,DZ,IUOE 793,1997-04-16,active 
+000872,Liam,Charbonneau,Truck Driver DZ,DZ,IUOE 793,2019-10-02,ACTIVE
+559,Jen,Reid,Equipment Operator,DZ,LIUNA 527,2003-01-25,ACTIVE
+000237,Dave,Fraser,Labourer,G,IUOE 793,22/09/1989,Active
+001150,Rob,Hall,Pipe Layer,G,Teamsters 91,2001-11-20,ACTIVE
+447,Kevin,Hutchison,Equipment Operator,DZ,Teamsters 91,16/05/1989,ACTIVE
+000795,Chris,Boisvert,Truck Driver AZ,AZ,IUOE 793,26/06/1992,active
+000629,Gurpreet,Campbell,Equipment Operator,G,Teamsters 91,1992-07-20,Active
+000740,Jeff,Séguin,Truck Driver AZ,AZ,Teamsters 91,14/09/2012,Active
+001268,Chris,Brunet,Project Manager,G,Teamsters 91,20/04/2000,ACTIVE
+000279,Gurpreet,Smith,Labourer,G,LIUNA 527,02/11/1988,active
+1194,Liam,Smith,Pipe Layer,G,Non-union,05/11/2009,ACTIVE
+000915,Kyle,Wilson,Truck Driver DZ,DZ,Teamsters 91,14/03/1992,ACTIVE
+000506,Rob,Smith,Equipment Operator,G,Non-union,04/07/2009,Active
+000944,Gurpreet,Hutchison,Foreman,G,Non-union,22/04/2010,Active
+000258,Priya,Anderson,Labourer,G,IUOE 793,09/01/2001,Active
+000245,Nathan,Haddad,Labourer,G,LIUNA 527,25/09/1996,ACTIVE
+964,André,Murphy,Foreman,DZ,LIUNA 527,2010-05-05,active
+789,Jen,Gélinas,Truck Driver AZ,AZ,Non-union,14/07/2015,ACTIVE
+000128,Sylvie,Thériault,Labourer,G,Teamsters 91,2017-06-10,active
+000493,Priya,Hutchison,Equipment Operator,G,Teamsters 91,08/11/2011,ACTIVE
+821,Kevin,Lalonde,Truck Driver AZ,AZ,Teamsters 91,07/02/2000,Active
+001191,Harjit,Boisvert,Pipe Layer,G,LIUNA 527,1995-03-10,active
+000693,Jen,McLaren,Truck Driver AZ,AZ,Teamsters 91,2015-03-27,ACTIVE
+001093,Dan,McLaren,Concrete Finisher,G,IUOE 793,1996-02-26,ACTIVE
+001188,Stéphane,Lapointe,Pipe Layer,G,LIUNA 527,12/10/2014,active
+280,Wei,Smith,Labourer,G,IUOE 793,2013-12-22,ACTIVE
+000380,Tom,O'Brien,Labourer,G,LIUNA 527,27/07/1989,active
+001279,Mark,Kennedy,Project Manager,G,Teamsters 91,2005-12-12,ACTIVE
+467,Carlos,Hall,Equipment Operator,DZ,LIUNA 527,20/09/2008,ACTIVE
+001040,Owen,Brunet,Asphalt Raker,G,Teamsters 91,25/07/2005,ACTIVE

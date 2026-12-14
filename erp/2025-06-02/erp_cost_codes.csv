@@ -1,0 +1,49 @@
+cost_code,description,cost_type,unit,active_flag
+01-010,Mobilization,S,ls,Y
+01-020,Traffic control,L,hr,Y
+01-030,Site supervision  ,L,hr,Y
+01-040,Survey and layout,S,ls,Y
+01-050,Erosion and sediment control  ,M,m,Y
+02-110,Excavation - common,E,m3,Y
+02-120,Excavation - rock,E,m3,Y
+02-130,Trench excavation,E,m,Y
+02-140,Dewatering,E,hr,Y
+02-150,Backfill - native,E,m3,Y
+02-160,Backfill - granular,M,t,Y
+02-170,Pipe laying labour,L,m,Y
+02-180,Sanitary pipe supply,M,m,Y
+02-190,Watermain pipe supply,M,m,Y
+02-195,Manholes and structures,M,ea,Y
+03-210,Milling,E,m2,Y
+03-220,Asphalt HL3 supply,M,t,Y
+03-230,Asphalt HL8 supply,M,t,Y
+03-240,Paving crew labour,L,hr,Y
+03-250,Paver and rollers,E,hr,Y
+03-260,Tack coat,M,m2,Y
+03-270,Line painting,S,m,Y
+04-310,Concrete supply 32MPa,M,m3,Y
+04-320,Formwork,L,m2,Y
+04-330,Rebar supply  ,M,t,Y
+04-340,Finishing labour,L,hr,Y
+04-350,Curb machine  ,E,hr,Y
+04-360,Concrete pumping,S,hr,Y
+05-410,Granular A base  ,M,t,Y
+05-420,Granular B subbase,M,t,Y
+05-430,Fine grading,E,hr,Y
+05-440,Compaction,E,hr,Y
+05-450,Restoration and sod,S,m2,Y
+06-510,Aggregate production,E,t,Y
+06-520,Crushing,E,t,Y
+06-530,Loading at pit,E,hr,Y
+06-540,Stockpile management,L,hr,Y
+06-550,Topsoil stripping,E,m3,Y
+06-560,Bulk earthworks,E,m3,Y
+07-610,Trucking - tandem  ,E,hr,Y
+07-620,Trucking - tri-axle,E,hr,Y
+07-630,Trucking - tractor trailer,E,hr,Y
+07-640,Lowbed moves  ,E,ea,Y
+07-650,General labour,L,hr,Y
+07-660,Equipment operators,L,hr,Y
+07-670,Small tools and consumables,M,ls,Y
+07-680,Fuel,M,l,Y
+07-690,Trucking - misc (DO NOT USE),E,hr,N
